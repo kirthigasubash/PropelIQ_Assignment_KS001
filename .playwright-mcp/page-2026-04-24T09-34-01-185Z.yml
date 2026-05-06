@@ -1,0 +1,7 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - img "check mark" [ref=e5]: ✅
+    - heading "Service is running" [level=1] [ref=e6]
+    - paragraph [ref=e7]:
+      - text: "API Base:"
+      - code [ref=e8]: http://localhost:5000

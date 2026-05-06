@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+.idea/
+coverage/
+TestResults/
+logs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sw?

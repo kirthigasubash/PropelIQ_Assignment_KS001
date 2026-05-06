@@ -1,0 +1,15 @@
+# Terraform state — never commit
+*.tfstate
+*.tfstate.*
+
+# Variable files with real values — never commit
+*.tfvars
+
+# Terraform working directory
+.terraform/
+
+# Terraform Cloud backend credentials
+backend.hcl
+
+# Crash logs
+crash.log
